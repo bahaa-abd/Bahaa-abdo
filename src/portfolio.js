@@ -20,7 +20,7 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Bahaa Eddin Abdo",
+  username: "Bahaaeddin Abdo",
   title: "Hi all, I'm Bahaa",
   subTitle: emoji(
     "A passionate Backend  Developer 🚀 having an experience of building Web applications with  NestJs / Nodejs / ExpressJs / TypeScript / JavaScript some other cool libraries and frameworks and have some FrontEnd experience using ReactJs."
@@ -260,7 +260,7 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+963950513746",
+  number: "+49 177 7949494",
   email_address: "bahaaeddinabdo@gmail.com"
 };
 
