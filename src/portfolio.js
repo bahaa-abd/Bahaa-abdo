@@ -26,7 +26,7 @@ const greeting = {
     "A passionate Backend  Developer 🚀 having an experience of building Web applications with  NestJs / Nodejs / ExpressJs / TypeScript / JavaScript some other cool libraries and frameworks and have some FrontEnd experience using ReactJs."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/13jTADVwaqD-P-FgKeIK4s6hjvqU8ARya/view?usp=sharing", // Set to empty to hide the button
+    "https://drive.google.com/file/d/1IoY0CT-MUTrgP1RZzLy43GBs7QKnP6Uo/view?usp=drivesdk", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -38,7 +38,7 @@ const socialMediaLinks = {
   instagram: "https://www.instagram.com/bahaa_eddin_2001",
   gmail: "bahaaeddinabdo@gmail.com",
   facebook: "https://www.facebook.com/profile.php?id=100011475199047",
-  linkedin: "https://www.linkedin.com/in/bahaa-alden-abdo-622075252/",
+  linkedin: "https://www.linkedin.com/in/bahaaeddin-abdo-6b6792454?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
