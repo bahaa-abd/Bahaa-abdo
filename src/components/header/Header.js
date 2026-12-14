@@ -4,6 +4,7 @@ import "./Header.scss";
 import ToggleSwitch from "../ToggleSwitch/ToggleSwitch";
 import StyleContext from "../../contexts/StyleContext";
 import {
+  greeting,
   skillsSection,
   openSource,
   bigProjects,
@@ -29,7 +30,7 @@ function Header() {
         <a href="/" className="logo">
           <span className="logo-prompt">$</span>
           <span className={isLogoBooting ? "logo-name logo-command" : "logo-name"}>
-            {isLogoBooting ? "cat name" : "Bahaa Eddin Abdo"}
+            {isLogoBooting ? "cat name" : greeting.username}
           </span>
           <span className="logo-cursor"></span>
         </a>
